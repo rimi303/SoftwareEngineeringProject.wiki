@@ -6,7 +6,7 @@ End Time: 3:30 PM
 
 ## Decisions
 JAVA Programming Language is selected for the project.
-Javac is selected as a tool.
+Javadoc is selected as a tool.
 ## Actions 
 Research about at least two coding standards.
 Came up with at least one Documentation Tool (two if possible).
