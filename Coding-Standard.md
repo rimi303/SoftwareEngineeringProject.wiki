@@ -44,7 +44,7 @@ int  sumOfNumbers;
 ## Spacing Between lines :
 
 
-●arate each method within a class definition. Use one blank line to separate logical sections of code use two blank lines to separate within a method.               
+Separate each method within a class definition. Use one blank line to separate logical sections of code use two blank lines to separate within a method.               
 
 ### Example :   
 
