@@ -20,9 +20,9 @@ Link: [Generate documentation in IntelliJ IDEA using Javadoc(video)] (...)
 
 ##  Source Code:
 
- ![Pic1](https://drive.google.com/file/d/1qIOkDOTpK0mkdQpYw_nPCn1Hif4ygweu/view?usp=sharing)
+ ![Pic1](https://user-images.githubusercontent.com/61799054/109668099-050fc900-7b9b-11eb-976b-bc898f81c047.jpeg)
 
 ##  HTML Documentation:
 
-![pic2](https://drive.google.com/file/d/1xW-9s3i3ki21Qdob7l0DMgWupsZ7ndO3/view?usp=sharing)
+ ![Pic2](https://user-images.githubusercontent.com/61799054/109668378-5324cc80-7b9b-11eb-98e8-0287b3b9bf0f.jpeg)
 
