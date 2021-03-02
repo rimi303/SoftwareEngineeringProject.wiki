@@ -4,7 +4,7 @@
 # Installation process: 
 
 Javadoc tool- included in the JavaTM development kits. 
-You can obtain the Javadoc tool by downloading the relevant JDK or SDK. Make sure JDK/bin folder add to the PATH of an environment variable. Javadoc 5 is included in JDK 5
+You can obtain the Javadoc tool by downloading the relevant JDK or SDK. Make sure JDK/bin folder add to the PATH of an environment variable. Javadoc 5 is included in [JDK 5](https://www.oracle.com/java/technologies/javase/j2se-1-5.html)
 
 
 # Using Javadoc:
