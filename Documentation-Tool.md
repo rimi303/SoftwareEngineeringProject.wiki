@@ -14,7 +14,7 @@ You can obtain the Javadoc tool by downloading the relevant JDK or SDK. Make sur
 Link: [How to write doc comments for the Javadoc Tool](https://www.oracle.com/technical-resources/articles/java/javadoc-tool.html)
 
 
-Link: [Generate documentation in IntelliJ IDEA using Javadoc(video)] (...)
+Link: [Generate documentation in IntelliJ IDEA using Javadoc(video)](https://youtu.be/fAQB556HtiI)
 
 ##  Source Code Documentation Example:
 
