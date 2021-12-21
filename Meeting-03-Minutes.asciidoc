@@ -28,15 +28,16 @@ Research about Android Studio framework or template and smart using this and fir
 
 
 
-Action	                                 Allocated Members	          Due Date
+Action
+	                                                    Allocated Members	          Due Date
 
-Features-01,02	                           (RA, UH respectively)	   04-01-2022
+Features-01,02	                                               (RA, UH respectively)	   04-01-2022
 
-Features-03,04	                           (DD, JM respectively)	   04-01-2022
+Features-03,04	                                               (DD, JM respectively)	   04-01-2022
 
-Feature-05	                            (TR)	                   04-01-2022
+Feature-05	                                               (TR)	                   04-01-2022
 
-Previous Reviewing	                    (All members)	           03-01-2022
+Previous Reviewing	                                       (All members)	           03-01-2022
 	 
                      
 
