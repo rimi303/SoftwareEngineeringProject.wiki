@@ -14,7 +14,7 @@ class Student
 
 {
    
-//... 
+     //... 
 
 } 
 
@@ -22,7 +22,7 @@ interface IBookshop
 
 {
    
-//.....
+     //.....
 
 }
 
@@ -30,7 +30,7 @@ abstract class AUser
 
 {
    
-//...
+     //...
 
 }
 
@@ -91,7 +91,7 @@ public void FunctionSum()
  
 { 
                                           
-   // ...
+     // ...
         
 }
 
