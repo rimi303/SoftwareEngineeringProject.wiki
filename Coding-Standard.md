@@ -1,6 +1,6 @@
 # Identifier Naming and Capitalization :
 
-##You should use PascalCase for all declarations and names except loop counter variable.
+## You should use PascalCase for all declarations and names except loop counter variable.
 
 ●Use descriptive and meaningful names for all Variables, Function names, Constants, and other Identifiers and these Names start with Uppercase letter and for descriptive meaningful Name it should be PascalCasing.
 
@@ -11,27 +11,18 @@
 ### Example:    
 
 class Student
- 
 {
-
-  //... 
-                  
+   //... 
 } 
 
 interface IBookshop
-
 {
-
    //.....
-
 }
 
 abstract class AUser
-
 {
-
    //...
-
 }
 
 
@@ -80,13 +71,14 @@ Separate each method within a class definition. Use one blank line to separate l
 #### For Built in method follow the indentation like:  
 
 public  static  void  main (String[]  Arguement) {                                            
-   System.out.println("Hello"  +  "  "  +  "World");                                 
+      System.out.println("Hello"  +  "  "  +  "World");                                 
 
   } 
 
 #### For User define method follow the indentation like:                              
 
-public void FunctionSum() 
+public void FunctionSum()
+ 
 {                                           
    // ...        
 }
