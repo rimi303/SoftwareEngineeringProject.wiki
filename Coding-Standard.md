@@ -11,18 +11,27 @@
 ### Example:    
 
 class Student
+
 {
-   //... 
+   
+//... 
+
 } 
 
 interface IBookshop
+
 {
-   //.....
+   
+//.....
+
 }
 
 abstract class AUser
+
 {
-   //...
+   
+//...
+
 }
 
 
@@ -47,6 +56,7 @@ int ConstantName;
 ### Example  :   
 
 private int Function(Int Num1) 
+
 {                   
 
 }
@@ -79,8 +89,10 @@ public  static  void  main (String[]  Arguement) {
 
 public void FunctionSum()
  
-{                                           
-   // ...        
+{ 
+                                          
+   // ...
+        
 }
 
 
