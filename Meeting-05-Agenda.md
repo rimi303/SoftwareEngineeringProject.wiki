@@ -12,13 +12,14 @@ Daily scrum meeting about working through that we have planned sequentially.
  
 ### Actions
 Again, Research about at least two coding standards.
+
 Came up with at least one Documentation Tool (two if possible).
 
 
      Action                                                 Allocated members 
 
-Research Coding Standards                                   Rimi, Hanian
+Research Coding Standards                                         Rimi, Hanian
  
-Documentation Tool                                          Dola, Mawa,Tania Rahman   
+Documentation Tool                                                Dola, Mawa,Tania Rahman   
 
 
