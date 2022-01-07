@@ -14,7 +14,7 @@ End Time: 11:20 PM
 
       ### Rimi Akter(SCRUM MASTER): Register, login, logout, admin login and add new book as an admin feature-1 have already completed and next time some
 
-      modifications will do for better project show-casing. And also acting as Scrum Master.
+          modifications will do for better project show-casing. And also acting as Scrum Master.
 
       ### Dola: Exchange book implementation Progress nicely.
 
