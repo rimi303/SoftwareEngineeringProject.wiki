@@ -1,4 +1,4 @@
-**Date/Location:** 12-01-2022, Zoom Cloud Meeting Platform
+### Date/Location: 12-01-2022, Zoom Cloud Meeting Platform
 
 **Attendees:** Rimi Akter[Scrum Master], Tania Rahman, Dilara Yasmin Dola, Jannatul Mawa
 
