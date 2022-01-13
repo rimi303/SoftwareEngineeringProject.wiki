@@ -7,8 +7,7 @@
 * Make sure to follow coding standards.
 
 **Decisions Needed**
-* a line of text...
-* a line of text...
+* Which tool will be used in unit testing.
 
 **General Items**
 * Quickly list the work completed after the last meeting.
