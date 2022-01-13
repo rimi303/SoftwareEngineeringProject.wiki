@@ -6,10 +6,6 @@
 * Don't forget to document your code.
 * Make sure to follow coding standards.
 
-### Decision Needed
-*
-*
-
 ### General Items
 * Quickly list the work completed after the last meeting.
 * To know the upcoming plan of the members.
