@@ -7,11 +7,11 @@
 **End Time:** 10:35 pm
 
 
-### Decisions
+## Decisions
 * `JUnit` unit testing framework will be used for unit testing.
 * Discount will be available on various occasion.
 
-### Actions
+## Actions
 
 | Member Name | Todays Work | Upcoming plan | Problems Faced | Primary Solutions |
 |     :---:      |    :---:      |     :---:      |     :---:      |     :---:      |
