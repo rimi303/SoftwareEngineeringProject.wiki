@@ -1,4 +1,4 @@
-### Date/Location: 15-01-2022 at 11:00 PM in Zoom Cloud Meeting Platform.
+### Date/Location: 30-01-2022 at 10:00 PM in Zoom Cloud Meeting Platform.
 
 
 ### Information Updates/Reminders
